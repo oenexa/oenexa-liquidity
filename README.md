@@ -12,3 +12,11 @@ This repository authoritatively owns the **Liquidity & AMM Pool Domain**:
 ## 2. AMM Formula & Slippage Controls
 - **Invariant**: Constant-product invariant $(x + \Delta x \cdot (1 - \phi)) \cdot (y - \Delta y) = k$, with swap fee $\phi = 0.3\%$.
 - **Slippage Protection**: Explicit `minOutputAmount` checks preventing sandwich attacks and MEV frontrunning.
+
+## Documentation
+- [Documentation Index](docs/README.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [API Specification](docs/API.md)
+- [Changelog](docs/CHANGELOG.md)
+- [Security](docs/SECURITY.md)
+- [Roadmap](docs/ROADMAP.md)
