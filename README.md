@@ -14,9 +14,4 @@ This repository authoritatively owns the **Liquidity & AMM Pool Domain**:
 - **Slippage Protection**: Explicit `minOutputAmount` checks preventing sandwich attacks and MEV frontrunning.
 
 ## Documentation
-- [Documentation Index](docs/README.md)
-- [Architecture](docs/ARCHITECTURE.md)
-- [API Specification](docs/API.md)
-- [Changelog](docs/CHANGELOG.md)
-- [Security](docs/SECURITY.md)
-- [Roadmap](docs/ROADMAP.md)
+- [Architecture & Operations Baseline](docs/ARCHITECTURE.md)
